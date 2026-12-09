@@ -1,0 +1,31 @@
+# Watched pages. kind: release | markdown | json | html (selector = tag, tag#id, tag.class)
+# release fires on the first changed run; every other kind needs the same new hash on 2 runs in a row.
+# Owner = who acts on a change (free text; sent in the webhook payload).
+pages:
+  - name: l30d
+    url: https://api.github.com/repos/mvanhorn/last30days-skill/releases/latest
+    owner: ops
+    kind: release
+    fields: [tag_name, name, published_at]
+  - name: areach
+    url: https://api.github.com/repos/Panniantong/Agent-Reach/releases/latest
+    owner: ops
+    kind: release
+    fields: [tag_name, name, published_at]
+  - name: grokcl
+    url: https://x.ai/changelog/bot
+    owner: product
+    kind: html
+    selector: article
+  - name: xprice
+    url: https://docs.x.com/x-api/getting-started/pricing.md
+    owner: social
+    kind: markdown
+  - name: tsdocs
+    url: https://docs.typesafe.ai/llms.txt
+    owner: engineering
+    kind: markdown
+  - name: tsapi
+    url: https://api.typesafe.ai/openapi.json
+    owner: engineering
+    kind: json
