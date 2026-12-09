@@ -1,10 +1,92 @@
-Dec 3
-Grok Bot 1.7.0Routine dialog, saved logins, and easier updates
+Dec 8
+Grok Bot 1.9.0In-chat cart, flight details, and Connect apps
+Includes 1.8.0
 New
+A product offers Add to cart. Once the cart holds something, a Cart button with the item count shows in the chat's header. Cart lists your items by store, Checkout asks the Bot to check out, and Clear cart, Remove and Cancel checkout are in its menus.
+The account menu adds Changelog.
+With Outlook connected, the Bot can save a whole message as an .eml file.
+In Settings under Computer, Trusted CA certificates lets you add and remove the certificate authorities that the Bot's computer and your connectors trust.
+Improved
+A flight's details spell out its bag and change rules, such as No change fee, where they used to say the rules were not given. A search can also list the fare that includes a bag or a change you asked for, and More flights opens without the chat jumping.
+When no airline site is on record for a fare, the Bot looks up who sells those flights by flight number and asks you before it books there.
+A voice call opens out of the Bot's name pill in the chat header into one bar with the Bot's picture and the call controls, and folds back into the pill when you hang up.
+In Connect apps, View all on Recommended for you filters the list in place, every row under Installed shows its state, such as Connected or Blocked by team admin, and a row reads Connecting… while its sign-in is open in your browser.
+In Connect apps, a connected app shows a gray Connected badge with a check, a connector's page no longer shows Share, and an app that failed to connect reads Couldn't connect instead of Error.
+A routine's Instructions open in place with Show more and Show less instead of in a floating card.
+A routine's filters and instructions show Slack people and channels by name.
+In Settings under Bot, each Timezone row lists its GMT offset, the zone's name and a city, and Search timezone finds a zone by a city in it or by an offset.
+On a weather card, picking a day shows that day at once, pointing at an hour shows its chance of rain, and the card is shorter.
+A place's page puts Call, Website and Directions together, and place cards name more kinds of places, such as Lodging.
+Double-clicking the divider of the sidebar or of the Bot details pane puts that pane back at its default width.
+A picture or video opened full screen follows the app's light or dark theme instead of always using a dark backdrop.
+While your computer is offline, Settings and Connect apps say Offline or Available when you're back online instead of showing a spinner.
+The Couldn't start Grok Bot screen offers Reload beside Try again, and the screen shown when the Bot's computer can't start offers Try again.
+When the network you are on blocks the Bot's computer screen, the screen pane says the screen is blocked on this network and that it comes back on its own when you switch networks, and it offers Retry.
+While a new Bot is still being created, a message waiting to send shows its pictures and files, reads Sending…, and offers Cancel.
+In a window narrower than 640 pixels, the Settings navigation collapses to a rail of icons.
+A reply the Bot sent to Slack shows a line under it that reads Sent to Slack, or Sent to and the channel's name for a public channel, in place of the Slack pill inside the reply. The line opens the message in Slack.
+A Team Bot that another Bot asked can reply to a Team Bot you already chat with, and Bots stop after 20 messages between them.
+In Search, Team Bots you have not added list the ones shared with you first, then the ones more people use.
+In a Bot's profile, Shared connectors are listed as rows like the ones in Connect apps, with a check at the end of a connector the Bot already has.
+An app card from a connector can show in the chat for any connector that offers one, not only for a short list of them.
+An Auto-review approval card names the website an action is on.
+Asked where to turn on approving purchases without asking, the Bot points to the Confirm purchases row under Vault, Payments in Settings.
+On your own Bot computer, your personal Tailscale network works in every chat except group chats, including direct messages with your team's Team Bots.
+In Settings under Computer, a Tailscale row offers Sign out.
+Fixed
+Copy in a message's More menu copies the text you highlighted in that message, and the whole message when nothing in it is highlighted.
+While you are composing a character with an input method, Enter and the arrow keys no longer send the message or move a highlight.
+A voice call that drops redials the same conversation. Its opening greeting comes in the voice language you set, and what the Bot says on a call stays on the call, not in the text chat.
+Stopping voice dictation before you say anything goes back to the message box without showing Transcribing….
+Quote pills in the message box stay on screen when the box is hidden and shown again.
+Switching between the light and dark theme changes the colors at once instead of fading.
+Keyboard focus shows a visible ring again on controls such as Find in chat, the Connect apps search and choice fields in chat.
+In the command palette, moving with the arrow keys leaves only the current row highlighted.
+In dark mode, the New messages pill is readable.
+In a short window, the purchase, invite and Add Bot template dialogs keep their buttons on screen and scroll the rest. A dialog that is busy, such as Import from CSV while it imports, no longer closes on a click outside it.
+While you control the Bot's computer, the arrow keys stay in its screen. If the view of the computer fails, it says Can't show the Bot's computer and offers Retry.
+Saving a file the Bot sent tries a stalled part again instead of failing the save.
+A computer is listed under the name your operating system gives it, without a .local ending.
+When Settings can't load the computer's update status, it says Couldn't load computer update status and offers Try again.
+Unsaved typing on a skill's page stays when you switch chats or open Settings, and closing the page asks Discard changes? first.
+After you edit a skill by hand, the Bot's next edit of that skill keeps your changes.
+Private skills stops loading after 30 seconds when the Bot's computer does not answer, and shows Couldn't load skills with Try again.
+A personal Bot's Library lists the files saved for it even when you are on no team.
+Copy image on a picture inside a Page copies that picture.
+Removing an app in Connect apps also ends a sign-in to it that had not finished.
+A connector that nobody has signed in to shows Connect at the top of its page and hides Accounts until the first sign-in.
+When a connector's sign-in server refuses Grok Bot, the sign-in says so instead of showing a general failure.
+In the details pane, a routine's switch takes one change at a time and shows as busy until that change is saved.
+A routine does not post its warning to connect an account again when a connect card for that account was posted recently.
+A routine that listens to a connected app waits and tries again when the app limits its requests or has a server error, instead of being paused as broken.
+A routine that watches a connected app still picks up items that arrive past the number it reads in one check.
+A Slack message that starts a routine starts one run even when Slack delivers it twice, and angle brackets and ampersands typed in a Slack message reach the Bot as typed.
+A routine that listens in Slack or Microsoft Teams no longer shows a working status in a thread unless the Bot has posted there or is tagged.
+An approval card for saving a file that isn't text shows its path, size and type instead of its raw contents.
+When sending invites fails, the Invite teammates dialog stays open and says Couldn't set up your team. Try again. A link that can't be made says Couldn't get an invite link.
+A failed order's receipt gives the short reason the store or bank showed.
+Shopping cards no longer show a site's icon as a product photo, and a shipment update that repeats its tracking link is still sent.
+A list of products priced in a currency that has no symbol, such as kr or CHF, is sent as product cards.
+Buy now asks whether to approve later purchases automatically only when the price is in US dollars.
+A phone call card keeps following the call's new lines after you scroll up a little and stop.
+Dec 3
+Grok Bot 1.7.0Pages updates, routine dialog, and saved logins
+New
+Click or select any part of a Page and leave a comment, and Bots edit that spot. Comment on as many parts as you like and send them all at once, so you can make several changes without describing each one in chat.
+Pages can pull live data from your connected apps. Open a Page and the numbers are current, without asking a Bot to update it first.
+Each person who opens the same Page sees their own data from their own connected apps, which makes one Page work for a whole team.
+Add buttons to a Page that run a Bot's routines, like following up on every overdue invoice, enabling whole workflows to start from the Page you're already looking at.
+Buttons on a Page can take an action in a connected app, like sending a message you've reviewed, after you confirm.
+The first time a Page reads, changes, or runs something in a connected app, it asks you once for that Page.
+Pages can use D3 and three.js for richer charts, maps, and 3D views.
+Add photos, screenshots, generated images, and your brand colors to a Page, so it's ready to share.
+Pages are now available on Enterprise teams.Enterprise
 A routine opens in a dialog titled with the routine's name, with Active or Paused under it. Its footer has Delete, then Pause or Resume, then Edit. Delete and Pause or Resume show when you are allowed to use them, and Edit shows on a personal Bot you own.
 A routine on your own unshared Bot can fill your saved logins on the sites they are saved for, and it never changes what is saved.
 Where a Team Bot's Analytics shows Hours saved, it adds Unique users and New users cards beside it.
 Improved
+Routines can keep a Page current by updating just the numbers and rows, leaving the layout you designed as it is.
+Bots batch their edits to a Page and recover when an edit fails, resulting in faster, more reliable changes.
 A required update no longer covers the whole window with Update required. The app stays usable and shows the update in the sidebar and in Settings.
 On a routine's purchase card, the button that approves the purchase reads Buy then.
 Before it sends an order card, the Bot settles the checkout's required fields and the final total, and uses the paying card's billing address.
@@ -624,18 +706,3 @@ A routine run that needs a connector sign-in fails with Connector needs a sign-i
 When a provider rejects a connector's Client Secret, the message says to update the Client Secret in its settings, then reconnect.
 A connector on the Bot's computer that stops running starts again, so the Bot can keep using it.
 A custom connector your team policy blocks shows the admin's reason instead of Something went wrong.Teams
-Nov 4
-Grok Bot 0.78.5Scheduled reorders and Slack linking
-New
-A scheduled reorder of your usual list asks for one approval per order, and that approval shows the checkout total.
-You can connect your personal tailnet from the Tailscale plugin, so Bots can reach MCP servers on it.
-When a reply needs your Tailscale device, the chat shows a Tailscale connect card.
-Improved
-Linking a Slack workspace ends on a page that names the workspace, with See your connections and Open Slack.
-Routines you schedule can run on your Bot computer while it is connected to your tailnet, and it runs only what you send it yourself.
-When Google ends a connector's access again soon after you reconnect, the Bot explains why it may not last and links your Google security checkup.
-Fixed
-While a checkout is still finishing, the order card stays on Order submitted instead of saying the order couldn't be confirmed.
-Greetings and small talk keep a working line such as Thinking it through while the Bot replies.
-Tailscale no longer signs you out when your login is briefly missing, and a real sign-out says why.
-In the last day, usage reset and trial labels count down in hours or minutes.

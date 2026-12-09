@@ -56,6 +56,8 @@
 - [Tool-call safety gate](https://docs.typesafe.ai/cookbooks/langchain_safety_gate.md): Before a LangChain agent for customer support runs a tool, it asks Jev whether to run it, get a person's approval first, or refuse. We grade this gate on 24 labeled tool calls.
 - [Pydantic AI quickstart](https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart.md): Build a Pydantic AI agent that uses Jev as its model. Jev answers each field of the agent's output as a question, with a probability you can act on in code.
 - [Banking assistant](https://docs.typesafe.ai/cookbooks/pydantic_ai_banking_assistant.md): Route banking requests with Jev in a Pydantic AI agent. When Jev's probability for its pick is low, the app asks the customer and offers the routes Jev rated likeliest.
+- [DSPy quickstart](https://docs.typesafe.ai/cookbooks/dspy_quickstart.md): Build a DSPy program that uses Jev as its model. Jev answers each output field of a signature as a question, with a probability you can act on in code.
+- [Question tuning](https://docs.typesafe.ai/cookbooks/question_tuning.md): Tune a Noul question against your own labels with DSPy, and see how the tuned question compares with splitting it into several questions.
 - [Made with Jev](https://docs.typesafe.ai/demos.md): Working projects built on Jev, and how each one works.
 - [Airbnb listing search in Google Sheets](https://docs.typesafe.ai/demos/airbnb-listing-search.md): Describe a stay in plain English and get the 10 best of 1,000 Cape Town Airbnb listings, scored out of 10, in about a second, from a formula in Google Sheets.
 - [Smart home assistant demo](https://docs.typesafe.ai/demos/smart-home.md): Demo code: a smart home assistant that uses Jev to evaluate user requests.
