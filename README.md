@@ -133,3 +133,7 @@ If either secret is missing, the POST fails, or the status is outside 200-299, t
 ## Built with Grok Build
 
 This project was built with Grok Build agents, and it is maintained with them.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
