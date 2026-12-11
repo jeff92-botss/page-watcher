@@ -1,3 +1,44 @@
+Dec 9
+Grok Bot 1.10.0Hidden Bots, animated pictures, app connecting
+New
+Drag a Bot onto Hidden Bots to hide it, or drag it back onto the list to show it again.
+A Bot with a custom picture animates that picture while it works, thinks and listens.
+The Bot won't call a number on the Do Not Call list, and tells you that person asked not to be called.
+Team admins can hand a Team Bot to a new owner with Transfer ownership, and the Bot shows Transferring while it moves.
+When Private Inference is locked for your team or organization, every member uses it, and changes to who is enrolled are refused.
+Improved
+Names, prices, figures and the text on Bot pages, places, events and results can be selected and copied, while labels and controls still can't.
+Purchases you set to approve automatically can pay for a one-item order you asked for even if you never saw its product card, within your order and per-order limits. An order that doesn't match waits for Pay.
+Connect apps has taller Connect buttons, shows Add a custom connector only under the whole catalog, and marks a connector your team admin blocked with a Blocked by team admin pill.
+The Tailscale page lists Accounts, one row for each tailnet you can use, and the Bot's computer reaches short names and 100.x addresses on your tailnet.
+Replying to a message shows a compact quote chip beside your text, notices share one card with a Dismiss button, and the quick reaction bar has larger emoji.
+A Page link in a file, the Library, routine instructions or a Bot's knowledge opens in the app, and saving a file the Bot sent saves code as .txt and refuses types it doesn't allow.
+When you ask to clean up your inbox, the Bot now always offers every suggested sender on one card where you can tick several.
+After a product search, the Bot offers to buy only options a source said are in stock, and offers to tell you when a sold-out one is back.
+Flight search can show fares in the currency you use, and asking to cancel a flight before its ticket is issued shows a cancel card that waits for the ticket, then cancels for the refund shown.
+Fixed
+While you scroll a chat, replies with images, tables, lists, headings and code blocks keep their own space instead of overlapping the next message. A message that can't be shown reads Couldn't render this, and the rest of the chat stays.
+When you switch accounts or sign out, calls, actions, dialogs, toasts and voice picks from the account you left stay with it, and its teams and tool permissions are never shown as yours.
+When you can't use the Bot's computer view, the Computer tab says Bot's computer view isn't available instead of offering Wake. Opening a waking computer drops stale can't-reach messages, and a busy screen offers Cancel.
+Checking out or going back to chat from the cart lands you in the chat, and paid cart lines clear once a replacement order is placed. When Pay can't go through, the order card asks you to try Pay again or shows Check price again.
+When booking a restaurant, the Bot reports a reservation as done only after it sees a confirmation, checks for one before submitting again, and asks you for payment when the restaurant wants a card or deposit.
+When a saved flight price has expired, Book searches again and keeps the same flight and fare. Canceling a flight tries the airline again after a temporary error, and a ticket that can still be voided shows its refund card.
+An X Money payment you approve in the X app after the Bot stopped waiting still goes through, and the Bot tells you it is done.
+An image that is slow to load, such as while the Bot's computer wakes, shows Couldn't load image with Retry and loads once the computer is up.
+A Bot's computer no longer freezes when its system log fills, a chat with very large messages opens and the Bot answers, and when a site blocks the Bot's browser it clears that site's bot-check cookies and reloads once.
+Saving a file on a slow connection finishes instead of ending on Couldn't save this file, and a refused image save shows the same Couldn't save this file box.
+Opening Connect apps lets you type in its search at once, a renamed connector account shows its new name at once, and a refused sign-in says Authentication failed with the reason.
+Names that only your tailnet's nameservers or search domains know now open on the Bot's computer, and after a Tailscale sign-in the tab says All set! Feel free to return to Grok Bot.
+A routine run that fails is marked failed in its run history instead of staying running, a run waits for a helper's result before it reports, and a scheduled automation waits longer for its connectors to load.
+In a meeting, the Bot's voice plays without chopping, and the report afterward says what it didn't do and why instead of listing it under Next Steps.
+On a call the Bot places, the live transcript and Take over show as soon as it connects, and during a voice call the call bar's controls and the Bot's picture are back to their earlier size.
+A Bot's Notifications switch keeps what you saved after a reload, and mouse Back and Forward step through an open dialog instead of switching the Bot behind it.
+When a chat can't post to Slack, the Bot says nothing was sent instead of claiming it was, and a teammate's answer on a helper's approval card reaches that helper.
+On a phone your organization manages, sign-in follows its device sign-in policy, and pull request cards on the phone show the live merge status.
+Removed
+A Personal tailnet you never connected is left off the Tailscale page when your team has a company tailnet.
+When the Bot starts or mentions a cloud agent, it sends a link named after the agent instead of a card.
+Only members your organization enrolls use Private Inference, and an enrolled member can't switch back to the standard models.
 Dec 8
 Grok Bot 1.9.0In-chat cart, flight details, and Connect apps
 Includes 1.8.0
@@ -636,73 +677,3 @@ With a team selected, Always allow on a local command saves, and your computer i
 Email the spam filter holds is kept so the Bot can read it when you ask, and it still doesn't wake you.
 A failed Microsoft Teams admin sign-in shows Microsoft's error, with Try again and Back to dashboard.Teams
 On an Enterprise trial, the Bot replies instead of saying it hit a usage limit.Enterprise
-Nov 5
-Grok Bot 0.79.2New app icon and gift requests
-Includes 0.79.0 and 0.79.1
-New
-Asked to find a gift, the Bot asks for the recipient, budget, occasion, and deliver-by date, and never orders one that arrives late.
-On several major US airline sites, booking a flight follows the site's steps, and a booking that stops ends with a link to finish.
-Gmail and Outlook draft cards list attached files, and Send includes them.
-When a web page hides instructions for AI agents, the Bot tells you it found them and didn't follow them.
-A message you send in New chat while Create New Bot is still running goes to the new Bot and stays on screen.
-Settings offers Slovenščina, and the app opens in Slovenian when your system language is Slovenian.
-The Bot's computer can run ssh and psql.
-The Library has filters for Pinned, All, Pages, Media, Links, Files, and Apps.
-With one Bot, the sidebar hides behind a toggle. With two to four it shows as a narrow rail, and with five or more in full.
-Setting up an AWS plugin asks for an AWS access key ID, secret access key, optional session token, and region.
-The Bot can create and edit images of real people, using reference photos for well-known ones.
-Admins can set a Bot Computer Retention Period, after which inactive members' Bot computers are terminated.Teams
-Improved
-The desktop app has a new flat Grok Bot icon.
-After you tap Pay, a blocked checkout continues in the same run, and the reply can include the order number and total.
-While shopping, the Bot enters only discount codes you or a tool gave it, and tells you when a site rejects one.
-The Bot searches your connected Gopuff store, or searches products, without asking you to connect Gopuff first.
-Signing in at gopuff.com offers a Let Grok Bot use Gopuff card with Add.
-Commands that open or unlock your Tesla, or let someone drive it, always ask for your approval.
-Auto-review cards say what paused an action: your Ask first rule, your team's Ask first rule, or your Needs approval setting.
-Chat search shows Searched recent messages, with Search older to look further back.
-Connector search lists name matches first, so typing salesf shows Salesforce at the top.
-Connector icons share one size and a contrasting background, so they stay visible in both themes.
-To share text with a live phone call, a card asks Send this to your call?, and you can edit the text first.
-Asking a Bot to save a file to its Library puts it in Bot's files for everyone who can use the Bot.
-Apps that a connector returns inside its answer show as interactive cards in the chat.
-Microsoft connector sign-ins open with your account already filled in.
-A connector sign-in your organization's admin blocked says it is blocked by your organization, with details to send your admin.
-On a Google Docs, Sheets, or Slides page, the Bot offers that app's connector, adding it if needed, before handing you the browser.
-Asked about a Google app you haven't added, the Bot can offer to add its connector.
-When a connector on the Bot's computer fails to start, the Bot names the likely fix, such as a missing command, permission, or credential.
-In a meeting, the Bot answers a request from you or a manager without first holding its reply for review.
-Email the Bot reads or writes joins hard-wrapped lines back into paragraphs and lists.
-After you approve a Link payment, a Done in Link page sends you back to Grok Bot.
-Fixed
-Before placing an order, the Bot rechecks the shipping and total you approved, and tells you if the charged total differs.
-With no saved card, the Bot opens a secure Card number form before the order card, and Pay uses that card.
-Card fields inside payment frames and on other checkout sites fill in, instead of the Bot handing you the screen.
-Shopping cards show the product's photos and the chosen color's photo, and later colors and sizes show their price.
-A View at store page for a store the Bot manages opens in the app instead of This page could not be opened.
-After you approve a Link payment, the Bot keeps checking for about ten minutes before saying the request is still pending.
-Files you upload from your phone are copied onto the Bot's computer, so it can open them.
-A one-off routine turns off after it runs instead of firing again next year.
-You're offline shows only when your computer is offline, and an unreachable Bot computer gets its own message.
-Long Library histories no longer hang the app, and Load older history loads the next batch.
-An open Page reloads to its latest version after a reconnect, and a Page that fails to load retries once.
-A finished coding run shows Merged when its pull request merges, instead of staying on Ready for review.
-On Windows, Grok Bot no longer freezes for seconds the first time it loads a JPEG.
-Switching back to a chat no longer makes the text jump, and opening a task no longer flashes the main chat.
-A Bot created while the list was unavailable appears on its own instead of after Try again.
-Search with no matches says No results, and going back from a plugin opened in search returns to that search.
-The usage chart shows the same usage as the meter, including for a team you belong to.
-In dark mode, Purchase Credits in Top up your balance shows its label instead of a blank white button.
-Pages that pass very large or looping connector data no longer crash the app.
-When 1Password doesn't finish connecting, the message asks you to try connecting again.
-Choosing a time zone on your phone, with Set Time Zone Automatically off, sets the Bot's clock to that zone.
-The Bot's computer runs Node.js scripts, including ones that start with #!/usr/bin/node.
-When routine history cannot load, the Bot says it cannot check recent runs instead of saying the routine never ran.
-If a connector sign-in times out, coming back to the app picks it up again, and finishes it if you already signed in.
-When one of your Gmail accounts signs out, the Bot names that account, and its reconnect card signs that account back in.
-Gmail drafts end with your account signature once, and drafts the Bot saves to Gmail keep it.
-In Slack, the Bot can open more file types, including files shared earlier in the thread.
-A routine run that needs a connector sign-in fails with Connector needs a sign-in, and says to connect it from the card in your Bot's chat.
-When a provider rejects a connector's Client Secret, the message says to update the Client Secret in its settings, then reconnect.
-A connector on the Bot's computer that stops running starts again, so the Bot can keep using it.
-A custom connector your team policy blocks shows the admin's reason instead of Something went wrong.Teams
