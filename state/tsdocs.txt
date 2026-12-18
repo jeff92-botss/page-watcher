@@ -76,6 +76,7 @@
 - [System One](https://docs.typesafe.ai/api/system-one.md): Answer one or more questions about the content supplied in `state`.
 - [List models](https://docs.typesafe.ai/api/list-models.md): List the models and aliases available to the authenticated account.
 - [Request rules and errors](https://docs.typesafe.ai/api/errors.md): Request limits, compression, and HTTP status codes
+- [Regional endpoints](https://docs.typesafe.ai/api/regional-endpoints.md): Choose automatic routing or restrict API request processing to the United States.
 - [Client SDKs](https://docs.typesafe.ai/sdk.md): Install a TypeSafe client SDK and use typed questions and answers in your application.
 - [TypeSafe Python SDK](https://docs.typesafe.ai/sdk/python.md): Install the TypeSafe Python SDK and get started with asynchronous or synchronous API calls.
 - [Basic usage](https://docs.typesafe.ai/sdk/python/usage/basic.md): Guides and patterns for working with the TypeSafe Python SDK.

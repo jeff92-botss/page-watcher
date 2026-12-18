@@ -1,3 +1,41 @@
+Dec 16
+Grok Bot 1.12.1PR cards, 3D cross-sections, and exit shortcuts
+Includes 1.12.0
+New
+Team members whose admin manages billing see usage cards as they approach and reach each limit with Request upgrade or Request higher limit, and More usage requested while a request is pending.
+A pull request link in chat shows a card with its title, status, repository, author, branches, and added and removed lines, and each code block in a reply has a Wrap lines control for long lines.
+In the fullscreen 3D viewer, Cross-section cuts a model along X, Y, or Z so you can look inside it and place a comment pin on the cut face.
+Linking a Slack user to your Grok Bot account sends your email a notice with an unlink button, a team Bot in Slack can message another team Bot you chat with, and owners and managers can change a team Bot's name, title, description, or picture from Slack.
+When a team Bot someone else owns replies in your chat with it, the desktop app notifies you, and a team with only you on it can hold Team Bots.
+A team Bot can work on its shared computer in its main chat and one-to-one chats, and can read and continue its owner's private cloud agent chat when the owner types in the app.
+In the fullscreen computer, the exit shortcut shows on the control bar, and Settings › General › Input lets you choose it: double-tap Option or Alt, double-tap Control, or Shift and Escape.
+While a connector account is connecting, Cancel stops the sign-in, and a connected Grok connector that signs in through OAuth or single sign-on can be removed with Disconnect and Confirm disconnect.
+When an app needs a secret the server can make, the secrets card shows the generated value with Copy, and you can ask your Bot who can open a published app and whether visitors sign in.
+Team admins get a Phone calls switch, on by default, and turning it off stops members' Bots from placing calls, answering the texting line, or registering a member's own caller ID.Teams
+A Bot can start a cloud agent on Ubuntu or on a blank machine with no repository, and the approval card names that platform.
+A product with no brand can show a row of similar products, and after an order your Bot can confirm a store's fraud-check email itself instead of stopping to ask.
+With a self-serve Grok Business seat on a team that is not connected, weekly included usage follows that seat.
+Enterprise team and organization admins can set desktop local connector modes, the localhost allowlist, and remote triggers, and a team under an organization policy sees those values as Managed by your organization.Enterprise
+When you ask your Bot to turn drafts off or back on, it shows a card, and the setting changes only when you tap it.
+A message that is only a hardware security key code asks Looks like a security key press, and is sent only after Send anyway.
+Once a Library list has grown past its first page, Show less folds it back to that page.
+On a turn with no computer, your Bot can list the names and sizes of the files inside an uploaded zip.
+When you talk to your Bot through the API and a connector needs sign-in, that conversation gets a private sign-in link marked only for you.
+Improved
+Product search keeps listings inside a price range you name and searches again when you ask for something cheaper, and a flight search can start from a holiday name instead of dates.
+During a voice call your Bot posts helpful cards, links, and maps in the chat beside its short spoken reply, and speaks updates and errors in the call's language.
+A Bot working on its computer keeps going when it stops early with time left, and a browser run that only partly finished can be sent back to keep working.
+Add another account on a connector starts sign-in right away and, on Microsoft apps, asks for a work or school account or a personal account, and connector cards show the app's description and wrap long lines.
+When a security check blocks publishing an app, the card lists plain headlines and any step you need to take, and a secrets card reuses a key you already saved and says which apps share it.
+Confirm purchases moves to Settings › Permissions, Ctrl or Cmd+L focuses chat or adds selected text to the prompt, and the time zone list is grouped by region.
+Fixed
+Voice calls redial when they drop while connecting, recover a microphone that stopped, keep the voice you saved, and answer photos you send in the chat during the call.
+The app stays signed in when a session refresh cannot sign, reloads your Bots after a network drop, and switching accounts loads that account's Bots and chat instead of an empty window.
+One press of Send sends a message once and clears the box, the box stays empty while a message sends, and typing > quotes only that line.
+Quick Chat and Point and Chat stay open and on top on Windows across display changes and full-screen apps, keep your app in front on a Mac, and no longer crash when displays change during a pick.
+Your Bot's computer finishes waking when its desktop is not running, its browser relaunches if Chrome stops, and newly connected Tailscale hosts and short names work without recreating the computer.
+Removed
+Double-clicking a Bot in the sidebar no longer opens a rename box and Bot actions no longer lists Rename Bot, so rename a Bot in its Details pane, and Lemon is gone from the mark color picker.
 Dec 14
 Grok Bot 1.11.3Apps, Outlook mail routines, and OneNote
 New
@@ -551,117 +589,3 @@ Personal MCP servers saved in the app follow your team's MCP allowlist and the 1
 While a call transfer is still ringing, the Bot no longer says the transfer failed.
 On a Bot's own Slack app, a former owner is no longer treated as the owner and is asked to link their account.
 When a Bot's owner has no seat on the Bot's team, the Bot says so once instead of retrying.Teams
-Nov 16
-Grok Bot 1.2.0Flight redesign and hotel maps
-New
-Google phone checks in a Bot's message show a Google verification card with a QR code to scan or open on your phone.
-Team admins can turn off Proactive messages for the team's Bots from the dashboard.Teams
-Connectors that use your organization's single sign-on connect with Sign in with SSO, and your browser returns you to the Bot afterward.Enterprise
-Hotel photos open in a full-size viewer with the hotel name, a photo counter, thumbnails, and previous and next buttons.
-Hotel and place maps have Zoom in and Zoom out buttons, the Location map can be dragged and recentered, and hotel pages add Copy address.
-In the expanded Mermaid diagram view, right-click and choose Copy Image to copy the diagram as a PNG.
-Improved
-Flight results are redesigned: select a flight to see Full details and Book, or expand it for bags, changes, and refund rules.
-Flight searches show their steps, such as Searching flights and Checking the fare, and Book buttons hide while the Bot books that flight.
-When no flights match your airline, departure time, or stop filters, the Bot shows the closest options and says which filters it relaxed.
-The Tasks page groups Done, Canceled, and Archived tasks into one Closed section, with filters for each and search.
-On the Tasks page, click a task's files pill to list its files and open any of them, and task tags show as colored pills.
-Follow-ups, corrections, and repeats of tracked work continue the existing task and build on its earlier results instead of starting over.
-When the Bot rewrites a Page you have open, a New updates available pill loads the latest version at your scroll position.
-Clicking Update closes the dialog at once, the sidebar shows checking, download, and preparing progress, and Grok Bot restarts when ready.
-Take over and End call on a live phone call card ask you to confirm first, so a misclick no longer ends or transfers the call.
-Command approval cards show the exact command in full with hidden characters marked, and Allow once runs it one time only.
-Opening a prompt link asks you to confirm before it fills a Bot's chat box, and links with suspicious hidden characters are blocked.
-Open a Bot in its own window with New window in its right-click menu; double-clicking a sidebar row no longer pops it out.
-In Quick Chat, the element you pick stays highlighted in your Bot's color, and on macOS the Bot also sees the page title, address, and highlighted text.
-Product pages show up to four options per group with Show all, and About and Reviews sections with the rating and review count.
-Hotel pages show the review score with stars and the review count, the Website detail opens the hotel's site, and the map lists hotels beside it.
-Hotel and car rental results show the search radius in miles or kilometers to match your computer's settings.
-Shopping cards leave out products without a real photo when others have one, and a card with no photos arrives as a text list.
-Order tracking checks more often as delivery gets closer, up to hourly once a package is out for delivery.
-Before showing an order card, the Bot settles checkout contact details such as the receipt email, so payment doesn't stall after you tap Pay.
-When a sign-in page offers only a QR code to scan, the Bot sends you its link to tap instead.
-Auto-review decides on large and binary file writes on the Bot's computer, so safe ones go through without an approval card.
-The Bot's remote browser starts several seconds faster when it carries over your sign-ins, cookies, and open tabs.
-Automations that control the desktop type and respond much faster, matching interactive computer use.
-In meetings, the Bot picks up your answer to its question, or the rest of your request, said within a minute without its name.
-Asking the Bot to share a Project returns the Project's page and says who can join: the team, invitees only, or only its owner.
-When you're added to a Team Bot, its intro message can mention its role, its owner, and which team accounts it uses.Teams
-MCP tools you turn off for a server in your desktop MCP settings are also hidden and refused in your own Grok Bot turns, including routines.
-Flight searches check fares from more sources, so results come back more reliably with comparison options.
-Connector controls read Sign In, Sign In Again, and Sign Out, and apps that run locally say Runs on your computer after you sign in.
-On a team Bot, people who can use but not edit the Bot can click its skills in chat to view them read-only.Teams
-Unconnected plugins in the @ menu show just the plugin name and a Connect action.
-HTML file previews run without network access, so remote scripts, stylesheets, fonts, and images no longer load.
-Large Excel workbooks show their first rows right away while the rest of the sheet loads.
-The sidebar resize handle can be focused with Tab and resized with the arrow keys, Home, and End.
-Team admins manage Grok Bot network mode, allowed destinations, and team blocked sites from Security, beside the organization's blocked sites.Teams
-Group MCP allowlist imports show whether each rule applies Local only, Cloud only, or Local and Cloud, and ask you to confirm each surface's first rule.Teams
-The Setup column for customer-hosted computers shows each computer's team setup script status, with revisions and failure details on hover.Enterprise
-Team setup scripts set to run outside the guest container receive the team's Team Secrets and setup files.Teams
-When context sync is off, a Project's Notes page and Library say Context sync is not running instead of a generic loading error.
-Fixed
-Chat uploads over 25 MB, including videos, reach the Bot's computer so it can open and work with them.
-The Bot stops computer tasks stuck repeating the same clicks, and a hung click, keystroke, or wait stops after 30 seconds and tries something else.
-Computer use clicks land on their target instead of drifting up and to the left.
-Browser and screenshot tools wake the Bot's sleeping computer instead of refusing.
-Browser and desktop tasks no longer stop with a model not offered in your region error; the Bot switches to an available model.
-Hotel searches show bookable rooms and rates for hotels that previously said their rooms couldn't be shown.
-When a store doesn't accept your card's brand, the Bot offers a new order card with an accepted payment option instead of stopping.
-When X Money card payments aren't enabled for your account, the Bot says so and offers the same order with another payment method.
-Shopping and product cards appear reliably, including when the reply also links a product, and order and shipment cards appear in their task's thread.
-The Bot reliably notices when a checkout declines your card or asks for it again, and uses your own email for receipts and order updates.
-Approving a purchase card while the Bot replaces it no longer shows the new card as expired, and the replaced card shows as expired.
-Card numbers, expiry dates, and security codes are removed from memories, including long ones, team memory, Bots shared as templates, and forget requests held for review.
-Before filling a saved login, the Bot opens the site's sign-in page, and a fill that stalls stops after two minutes.
-When filling a form you answered, the Bot checks the open tab, so a crafted page address can't send your answers to another site.
-Connectors linked through your own account work in your private Grok Bot chats instead of showing as not connected.
-Connected apps no longer disappear for hours after a brief outage, and your MCP tools stay available when the server list briefly can't be read.
-Changes to your team's MCP allowlist and connector settings take effect right away, including after you add, edit, or remove a skill.Teams
-On Slack and X Chat, replies about a connector or plugin your team admin blocked name it and say it's disabled by your admin.Teams
-When a team admin has turned MCP servers off, the Bot refuses adding one right away instead of showing an approval card first.Teams
-Group MCP rules that list no servers keep the team's MCP servers, and Local only or Cloud only rules keep team servers allowed for Grok Bot.Teams
-In Slack, a shared Bot's sign-in link for a team-added connector opens a working sign-in page.Teams
-Skill links in replies on Slack and Teams show as their plain name instead of raw link text.
-A Grok Bot running on a team's own computer no longer picks up skills from the owner's personal computer.Teams
-An email to your Bot's inbox wakes a bot on that inbox's team, never one from another team.
-Grok Bot can read and upload SharePoint files in chats with no team selected.
-Meeting notes no longer get dropped when they take longer than 45 seconds to write.
-Transferring a Grok Bot's ownership completes reliably and pauses the previous owner's routines.
-Routines finish running their code before reporting back, and a routine deleted elsewhere is reported as already deleted.
-Work handed to another of your bots no longer leaves a task stuck in For Review.
-The Bot recovers when its code checker times out or a server hiccups mid-task, instead of ending with the work undone.
-A connector tool with a self-referencing input schema no longer stops the Bot from using your other connector tools.
-Asking for a usage breakdown of more than 20 bots or routines lists the top 20 with a note instead of failing.
-Publishing a skill to your team refuses links and unreadable files in its folder and names the entry to fix.Teams
-With a proxy set on the Bot's computer, healthy windows no longer restart, and taking over to sign in brings the open page forward.
-Editing a Page with the Bot keeps its summary, link preview card, live data, and visualizations, and printing or saving it as PDF includes the whole Page.
-The consent page for connecting an outside app to Grok Bot loads reliably for users with many bots.
-Grok Bot no longer says your phone isn't connected when the device status check is slow or the app is briefly in the background.
-The Test Setup Scripts panel in team settings masks Team Secrets and setup file URLs that scripts print.Teams
-Clicking Update installs the newest build, including when a newer version is downloading or a restart for an update failed on macOS.
-When a monthly spend limit blocks sends after buying credits, the banner stays visible and offers Increase limit.
-The Messages connector reads chats on macOS 14 and earlier, and older Macs say they need macOS 14 or later.
-The plugins dialog loads plugin status and skills for people on several teams, and plugins your admin disabled hide their Setup section.
-Signing out on desktop switches you to your other saved account instead of showing the sign-in screen.
-Connectors that need a data center before sign-in show a connect card where you pick it, and Connect shows Connecting… until you're signed in.
-Connectors on the From Grok shelf in Connect Apps show their logos and their server's host.
-Read-only tools in the built-in pull request connector count as reads, so Read-only bots can use them.
-Inline MCP App cards fill the conversation width and expand to their full height, so tall widgets are no longer cut off.
-Hotel photos load reliably, and hotel, car rental, and place pages scroll every tile and room card into view and let you select text.
-After a declined or cancelled flight booking, the trip card shows Book again, and expired cheaper fares no longer show a Book for button.
-Clicking a link inside a Page opens it in your browser, even on Pages with draggable strips or carousels.
-Pressing Enter twice quickly on a Search result opens it without sending the draft in the Prompt.
-Closing menus, dialogs, and panels with Escape returns keyboard focus to where you were, and dialogs open with focus on their first field.
-Keyboard shortcuts in a popped-out chat act on that window, and shortcuts no longer change the chat behind an open dialog.
-On Linux, the title bar Minimize, Maximize, and Close buttons work while a dialog that can't be dismissed is open.
-The Thinking indicator stays on a running turn after a reload or relaunch, and shows when a credit grant pays for the reply.
-The Tasks list and the chat header agree on which tasks are working, scrolling fast no longer shows blank rows, and long task titles truncate.
-A Bot profile's Routines section no longer gets stuck on Loading…, and a saved time zone that isn't valid no longer breaks it.
-Webhook routines on shared team Bots explain that only the owner can get the URL and key, or that team settings block personal API keys.Teams
-A teammate's new or shared bot no longer flashes in your own bot list in the sidebar and tray.Teams
-A skill name after @ in a reply, such as @pack-for-rain, links to the skill, and prompt links no longer fill a message box.
-Searching the Ctrl+K palette for emoji or symbols finds Bots and Pages with them in their names.
-Link preview cards close when you click outside or scroll, and checklists in chat match the spacing of other lists.
-Changing the language keeps Settings open on the same section, and onboarding fits small windows.
-Plugin account names over 255 characters show the limit inline, and the avatar editor no longer errors when the Bot's computer is unreachable.
