@@ -1,10 +1,22 @@
 Dec 20
 Point and Chat, app connecting, and bot computer
 New
+Tag @Bot in any Slack thread and your own Bot replies there with its own name and picture.Desktop 1.14.0+
+Message @Bot directly in Slack to chat one-on-one with your Bot.Desktop 1.14.0+
+@Bot can read your other Bots' work for context and hand a task to the one that fits best.Desktop 1.14.0+
+When several people tag @Bot in one thread, each person gets their own Bot.Desktop 1.14.0+
+Bots in Slack look up the right teammate to tag and follow up when you go quiet.Desktop 1.14.0+
+Bots in Slack listen to voice clips and notice when you edit a message.Desktop 1.14.0+
+Bots in Slack can DM several teammates to gather answers, forward messages, or share thread replies to the channel.Desktop 1.14.0+
 When your Tailscale key is close to expiring, your Bot warns you and offers to reconnect.
 Typing @ and an app's name in the message box also finds apps you have not connected, with Connect.Desktop 1.2.0+
 Erase computer in Settings wipes your Bot's computer so it starts fresh.Desktop 1.12.1+
 Improved
+Bots in Slack write short, conversational replies and stay quiet in big channels unless tagged.Desktop 1.14.0+
+Bots in Slack re-check the thread before replying and step back if a teammate has already answered.Desktop 1.14.0+
+Team Bots keep replying in a thread they've joined without being tagged again.Desktop 1.14.0+
+Bots in Slack know who's online or away and each person's local time.Desktop 1.14.0+
+Bots in Slack can send voice memos and read attached files more reliably.Desktop 1.14.0+
 After you send from Point and Chat, you can keep working in other apps while the chat stays on top.Desktop 1.14.0+
 Fixed
 Files you attach send even on networks that block the app's usual upload.Desktop 1.14.0+
