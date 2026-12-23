@@ -1,3 +1,27 @@
+Dec 20
+Point and Chat, app connecting, and bot computer
+New
+Tag @Bot in any Slack thread and your own Bot replies there with its own name and picture.Desktop 1.14.0+
+Message @Bot directly in Slack to chat one-on-one with your Bot.Desktop 1.14.0+
+@Bot can read your other Bots' work for context and hand a task to the one that fits best.Desktop 1.14.0+
+When several people tag @Bot in one thread, each person gets their own Bot.Desktop 1.14.0+
+Bots in Slack look up the right teammate to tag and follow up when you go quiet.Desktop 1.14.0+
+Bots in Slack listen to voice clips and notice when you edit a message.Desktop 1.14.0+
+Bots in Slack can DM several teammates to gather answers, forward messages, or share thread replies to the channel.Desktop 1.14.0+
+When your Tailscale key is close to expiring, your Bot warns you and offers to reconnect.
+Typing @ and an app's name in the message box also finds apps you have not connected, with Connect.Desktop 1.2.0+
+Erase computer in Settings wipes your Bot's computer so it starts fresh.Desktop 1.12.1+
+Improved
+Bots in Slack write short, conversational replies and stay quiet in big channels unless tagged.Desktop 1.14.0+
+Bots in Slack re-check the thread before replying and step back if a teammate has already answered.Desktop 1.14.0+
+Team Bots keep replying in a thread they've joined without being tagged again.Desktop 1.14.0+
+Bots in Slack know who's online or away and each person's local time.Desktop 1.14.0+
+Bots in Slack can send voice memos and read attached files more reliably.Desktop 1.14.0+
+After you send from Point and Chat, you can keep working in other apps while the chat stays on top.Desktop 1.14.0+
+Fixed
+Files you attach send even on networks that block the app's usual upload.Desktop 1.14.0+
+Pressing Esc once closes the details sidebar, even while you are typing in the message box.Desktop 1.14.0+
+Flight searches in another currency also show fares priced in US dollars, labeled by currency.Desktop 1.14.0+
 Dec 18
 Read aloud, skill files, and Teams channels
 New
@@ -482,69 +506,3 @@ In Send feedback, the form no longer scrolls up under the title while the keyboa
 A connector card that still needs sign-in says Not connected yet beside Authorize.iPhone 1.30.0+
 Tapping a second Bot on Home while a chat is still opening no longer closes the app.Android 1.30.0+
 Going back out of a chat puts the keyboard away as the screen closes.Android 1.30.0+
-Dec 3
-Pages updates, routine dialog, and saved logins
-New
-Click or select any part of a Page and leave a comment, and Bots edit that spot. Comment on as many parts as you like and send them all at once, so you can make several changes without describing each one in chat.Desktop 1.7.0+
-Pages can pull live data from your connected apps. Open a Page and the numbers are current, without asking a Bot to update it first.Desktop 1.7.0+
-Each person who opens the same Page sees their own data from their own connected apps, which makes one Page work for a whole team.Desktop 1.7.0+
-Add buttons to a Page that run a Bot's routines, like following up on every overdue invoice, enabling whole workflows to start from the Page you're already looking at.Desktop 1.7.0+
-Buttons on a Page can take an action in a connected app, like sending a message you've reviewed, after you confirm.Desktop 1.7.0+
-The first time a Page reads, changes, or runs something in a connected app, it asks you once for that Page.Desktop 1.7.0+
-Pages can use D3 and three.js for richer charts, maps, and 3D views.Desktop 1.7.0+
-Add photos, screenshots, generated images, and your brand colors to a Page, so it's ready to share.
-Pages are now available on Enterprise teams.Enterprise
-A routine opens in a dialog titled with the routine's name, with Active or Paused under it. Its footer has Delete, then Pause or Resume, then Edit. Delete and Pause or Resume show when you are allowed to use them, and Edit shows on a personal Bot you own.Desktop 1.7.0+
-A routine on your own unshared Bot can fill your saved logins on the sites they are saved for, and it never changes what is saved.
-Where a Team Bot's Analytics shows Hours saved, it adds Unique users and New users cards beside it.Desktop 1.7.0+
-Improved
-Routines can keep a Page current by updating just the numbers and rows, leaving the layout you designed as it is.
-Bots batch their edits to a Page and recover when an edit fails, resulting in faster, more reliable changes.
-A required update no longer covers the whole window with Update required. The app stays usable and shows the update in the sidebar and in Settings.Desktop 1.7.0+
-On a routine's purchase card, the button that approves the purchase reads Buy then.Desktop 1.7.0+
-Before it sends an order card, the Bot settles the checkout's required fields and the final total, and uses the paying card's billing address.
-After you tap Pay on an order card, the Bot pays with the card or wallet that Pay names, and sends a new order card when that way cannot pay.
-After a bank check fails, the Bot waits for you to tap Pay on a new order card before it tries the payment again. When a code is rejected, it asks you for a new one.
-Before asking in chat for a name, address, phone number or email that a page needs, the Bot types in what Vault already holds and asks only for what is missing.
-The Bot can compare up to three hotels or rental cars from a card in its reply, with their prices.
-A hotels card lists the hotels the Bot's reply names first, then the rest in search order.
-In a places list, each row is one button that opens the place's page, without icon buttons. On that page, the address opens the place on a map in your browser.Desktop 1.7.0+
-A store listing's marketplace seller shows under the store in Where to buy and on the Sold by row when it differs from the store.Desktop 1.7.0+
-A card in a reply, such as a weather card, a link list or a verification card, sits on its own row in the chat, and the message text beside it keeps its own actions such as Add reaction.Desktop 1.7.0+
-Pages follow the app's language: the words, numbers and dates a Page draws itself, and its loading and error notices. A Page opened in a browser draws its frame in the reader's language.Desktop 1.7.0+
-A trip Page follows the request: it leaves out a summary line that only says what is not set, and adds stay or drive rows only when you asked for them.
-The Library tab opens on a search field above its files, in place of the search icon in the pane's header.Desktop 1.7.0+
-Asked to connect Tailscale, the Bot checks the connection first and then offers the connect card.
-The Tailscale page lists Accounts first and labels the default row Personal tailnet.Desktop 1.7.0+
-When SharePoint cannot be added, its plugin page says why: Needs a team, Not set up for your team, or Team setup unfinished.Desktop 1.7.0+
-On Windows and Linux, shortcut tooltips and the command palette show Ctrl, Alt and Shift instead of Mac symbols. In a narrow window, the Keyboard shortcuts sheet stacks into one column.Desktop 1.7.0+
-In Bot settings, Language sits inside the Voice popover instead of on a row of its own.Desktop 1.7.0+
-In Shared connectors, a team plugin without a logo shows a colored letter, and a clipped title shows in full on hover.Desktop 1.7.0+
-The Team Bots window has a shorter top bar that appears once the header scrolls under it, and View all lines up with the buttons on the rows.Desktop 1.7.0+
-Fixed
-On a voice call, a pause of up to five seconds keeps what you say in one bubble.Desktop 1.7.0+
-On Windows, the chat no longer stays blank after the window is maximized or resized.Desktop 1.7.0+
-In dark mode, text that was white on white is readable, and the Sign in button is visible.Desktop 1.7.0+
-In a routine's dialog, the Instructions card stays inside a short window, and long text scrolls inside it.Desktop 1.7.0+
-A resumed routine shows a next run that is still ahead, not a time already past.
-A routine that is asked to delete itself during its own run can do so.
-A company Tailscale device shows Connecting… during sign-in, Joining while it comes online, and Couldn't connect with Retry if joining stalls.Desktop 1.7.0+
-Tailscale stays Connected while the device is idle. An expired company device says it has expired, and Connect signs it in again without a new approval.
-When a Page cannot be loaded, it says This page could not be loaded. and offers Try again.Desktop 1.7.0+
-The Page share sheet no longer jumps sideways when you search for people.Desktop 1.7.0+
-On a Mac, a file saved from the chat shows up in Finder instead of staying hidden.Desktop 1.7.0+
-A sidebar width you set by dragging is kept the next time the app opens, instead of going back to the default.Desktop 1.7.0+
-Holding Escape closes one layer at a time in dialogs, in Connect apps search and in the prompt.Desktop 1.7.0+
-Formulas in the Bot's messages keep symbols such as nabla and rho instead of breaking onto new lines.
-An @mention inside bold or italic text in a reply shows as a chip.Desktop 1.7.0+
-The voice Speed slider no longer bobs while you drag it.Desktop 1.7.0+
-After you sign in on the Bot's computer and hand it back, the Bot picks up on the tab you were on.
-When the computer's screen cannot start, the Bot asks you to run Update Bot's computer and says your files and logins stay.
-On a slow connection, a larger file that the Bot copies from its computer to yours arrives instead of failing after two minutes.Desktop 1.7.0+
-Opening and closing a product card no longer flashes a blank photo or a grey frame.Desktop 1.7.0+
-Every card expiry field adds the slash as you type, so 1227 becomes 12 / 27.Desktop 1.7.0+
-Starting a list or a quote right after an Add to chat quote pill keeps the pill and what you typed.Desktop 1.7.0+
-In Usage & billing, a Fixed on-demand monthly limit that cannot be saved says why, such as an amount under $1 or commas in the wrong place.Desktop 1.7.0+
-An app card from a connector loads when the connector's web address ends with a slash, and it no longer leaves a tall empty gap after the window moves to another display.Desktop 1.7.0+
-A skill name you set by hand stays when the Bot next edits that skill.
-On Linux, an install under /opt that no package manager owns is no longer offered a package update it cannot use; Settings says Updates aren't available on this platform. An install that apt or dnf has already brought up to date is no longer marked Update required because of its age.Desktop 1.7.0+
