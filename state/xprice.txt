@@ -51,6 +51,10 @@ Charged per resource returned in the response.
 | **Mute: Read** | \$0.001 per resource |
 | **Block: Read** | \$0.001 per resource |
 | **Profile Update: Read** | \$0.005 per resource |
+| **Media: Read** | \$0.005 per resource |
+> [!NOTE]
+>
+> When a request uses expansions that return media (such as `expansions=attachments.media_keys`), each distinct media object returned in `includes` is billed as a **Media: Read**, in addition to the Post. The same media object is charged once per UTC day, and requesting extra `media.fields` adds no charge. See [Deduplication](#deduplication).
 > [!NOTE]
 >
 > Pay-per-usage plans are capped at **3 million Post reads per monthly billing cycle**. If you need higher volume, upgrade to an [Enterprise plan](https://docs.x.com/forms/enterprise-api-interest.md).
