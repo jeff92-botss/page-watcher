@@ -4,7 +4,11 @@
 - [Quick start](https://docs.typesafe.ai/introduction/quickstart.md): Get up and running with Jev in 5 minutes.
 - [Jev with coding agents](https://docs.typesafe.ai/introduction/coding-agents.md): What Jev is (and isn't) when you're using a coding agent.
 - [Use cases](https://docs.typesafe.ai/concepts/use-case-map.md): Build business workflows where Jev makes the judgments and your code acts on them.
-- [System One](https://docs.typesafe.ai/concepts/system-one.md): System One models make fast, structured decisions for software. Jev is TypeSafe's flagship model and the first System One model.
+- [Best practices](https://docs.typesafe.ai/best-practices.md): How to divide a decision between Jev and your code, and how to write the state and questions for a Jev request.
+- [Judgments, not decisions](https://docs.typesafe.ai/best-practices/judgments-not-decisions.md): Jev makes the quick judgments. Your code owns the facts, the rules, the control flow, and the decision.
+- [Decomposition](https://docs.typesafe.ai/best-practices/decomposition.md): Split a decision into simple questions for Jev to judge, then use the answers to make the decision in code.
+- [Structure state and questions](https://docs.typesafe.ai/best-practices/structure-state-and-questions.md): Send Jev only the context each question needs, give the state and questions a clear structure, and point each question at specific nested state values.
+- [System One](https://docs.typesafe.ai/concepts/system-one.md): System One models make fast, structured judgments for software. Jev is TypeSafe's flagship model and the first System One model.
 - [State](https://docs.typesafe.ai/concepts/state.md): What state is, how to structure it, and how to give a System One model the context it needs.
 - [Primitives (Questions)](https://docs.typesafe.ai/primitives.md): The System One question types, the typed answers they return, how to choose between them, and how to ask several at once.
 - [Choice](https://docs.typesafe.ai/primitives/choice.md): A Choice is a System One question type for selecting one option from a defined set. The answer includes the selected option, a probability for each option, and confidence.
@@ -14,8 +18,7 @@
 - [Advanced: structure](https://docs.typesafe.ai/primitives/advanced.md): Instructions, Choice options, Score levels, and Noul criteria all accept JSON structure.
 - [Images](https://docs.typesafe.ai/images.md): Send images in a System One request: in the state, inside a question's instructions, and as the criteria a question is judged against.
 - [Confidence](https://docs.typesafe.ai/confidence.md): How Jev reports certainty, how it differs from probability, and how to use it to control system behavior.
-- [How to build with TypeSafe](https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md): Design AI-powered software by keeping code in control and giving Jev narrow, structured decisions.
-- [AI primer](https://docs.typesafe.ai/introduction/machine-learning-primer.md): Why TypeSafe trains decision models with calibrated probabilities instead of optimizing for generated text.
+- [AI primer](https://docs.typesafe.ai/introduction/machine-learning-primer.md): Why TypeSafe trains System One models with calibrated probabilities instead of optimizing for generated text.
 - [Patterns](https://docs.typesafe.ai/patterns.md): Architectural patterns for building systems with TypeSafe.
 - [Speculative fan-out](https://docs.typesafe.ai/patterns/fan-out.md): Send many questions in a single request, including speculative ones, and let your code decide what's relevant.
 - [Screen with a Noul first](https://docs.typesafe.ai/patterns/noul-screen.md): Ask one yes/no question first, and run the expensive step only when the answer is a clear yes.
@@ -41,6 +44,7 @@
 - [Pre-parsed value extraction](https://docs.typesafe.ai/cookbooks/pre_parsed_value_extraction_cookbook.md): Finds candidate emails, phone numbers, and amounts with a regex, has Jev pick the one you ask for, and normalizes that exact span in code.
 - [Structure recovery](https://docs.typesafe.ai/cookbooks/autoformat.md): Reconstructs Markdown from plain text that lost its formatting in two requests: one stitches hard-wrapped lines back together, one classifies every block (heading, list, code, callout).
 - [Shopping cart](https://docs.typesafe.ai/cookbooks/cart_from_primitives.md): Turns a natural-language cafe order into a structured cart: a shrinking-options loop of Choice questions finds every item, then one batched request per item fills its known fields.
+- [Generative UI coffee ordering with Jev](https://docs.typesafe.ai/cookbooks/generative_ui.md): Show a coffee order on screen while the customer is still speaking. After every few words, ask Jev whether the customer has ordered a new drink or changed one already on the order, then update the screen.
 - [Reading a scanned vaccination record](https://docs.typesafe.ai/cookbooks/reading_scanned_documents.md): Find each vaccine on a scanned travel record with a Noul and a Box, read the year of each dose with a Choice that can answer unreadable, and check each dose still covers the trip in a text-only request.
 - [OCR confidence and bounding boxes](https://docs.typesafe.ai/cookbooks/ocr_confidence_bounding_boxes.md): Check the values an OCR extractor read from invoice photos: Jev boxes each value, scores it against the page and against a crop of its box, and flags low scores for review.
 - [Feeder-cam visit log](https://docs.typesafe.ai/cookbooks/feeder_watch.md): Send frames from bird feeder camera footage to Jev with five questions, one of them a Box that finds the bird, then use plain code to turn the answers into a visit log per species.
